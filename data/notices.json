@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:59:36.599Z",
+  "generated_at": "2026-12-02T09:36:23.284Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,14 +7,22 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-01T07:59:30.625Z",
-      "count": 15,
+      "fetched_at": "2026-12-02T09:36:16.006Z",
+      "count": 16,
       "items": [
         {
           "id": "485673",
           "title": "[공지] [졸업] 2027학년도 상반기(2월) 국내 신규박사학위 취득자 조사",
           "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=485673&article.offset=0&articleLimit=10",
           "date": "2026-11-25",
+          "category": null,
+          "pinned": true
+        },
+        {
+          "id": "477970",
+          "title": "[공지] [기타] 2026-2학기 대학원혁신 Y-ARF 대학원생 우수 학술논문 게재료 지원사업 시행 안내",
+          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=477970&article.offset=0&articleLimit=10",
+          "date": "2026-09-01",
           "category": null,
           "pinned": true
         },
@@ -138,7 +146,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-01T07:59:32.362Z",
+      "fetched_at": "2026-12-02T09:36:19.408Z",
       "count": 20,
       "items": [
         {
@@ -238,6 +246,14 @@
           "pinned": true
         },
         {
+          "id": "486076",
+          "title": "[정보통신처 학사정보팀] 연세포털 로그인 2차 인증 시행 안내(12. 7.(월) 13:00~)",
+          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486076&article.offset=0&articleLimit=10",
+          "date": "2026-12-02",
+          "category": null,
+          "pinned": false
+        },
+        {
           "id": "486023",
           "title": "[모집 공고] 2027학년도 1학기 일반대학원 사회복지정책협동과정 강사 채용공고",
           "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486023&article.offset=0&articleLimit=10",
@@ -292,14 +308,6 @@
           "date": "2026-10-16",
           "category": null,
           "pinned": false
-        },
-        {
-          "id": "481905",
-          "title": "2027학년도 캠퍼스 내 소속변경 전형 안내(10. 27.(화) 09:00 ~ 11. 2.(월) 17:00)",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=481905&article.offset=0&articleLimit=10",
-          "date": "2026-10-12",
-          "category": null,
-          "pinned": false
         }
       ]
     },
@@ -309,9 +317,17 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-01T07:59:34.936Z",
+      "fetched_at": "2026-12-02T09:36:21.403Z",
       "count": 20,
       "items": [
+        {
+          "id": "2252",
+          "title": "바이오생활전공실험2 교과 안내 및 신청 공고 New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2252",
+          "date": "2026-12-02",
+          "category": "학사",
+          "pinned": true
+        },
         {
           "id": "2248",
           "title": "외국인 GLC 학생의 전공진입을 위한 한국어성적 제출 안내",
@@ -463,14 +479,6 @@
           "date": "2026-11-20",
           "category": "일반",
           "pinned": false
-        },
-        {
-          "id": "2241",
-          "title": "2027 IDP 수능유학박람회 · 캐나다유학박람회 개최",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2241",
-          "date": "2026-11-19",
-          "category": "일반",
-          "pinned": false
         }
       ]
     },
@@ -480,7 +488,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-01T07:59:36.599Z",
+      "fetched_at": "2026-12-02T09:36:23.284Z",
       "count": 0,
       "items": []
     }
