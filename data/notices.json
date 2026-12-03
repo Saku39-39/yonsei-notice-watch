@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:36:23.284Z",
+  "generated_at": "2026-12-03T13:59:09.598Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-02T09:36:16.006Z",
+      "fetched_at": "2026-12-03T13:59:05.770Z",
       "count": 16,
       "items": [
         {
@@ -146,7 +146,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-02T09:36:19.408Z",
+      "fetched_at": "2026-12-03T13:59:06.837Z",
       "count": 20,
       "items": [
         {
@@ -317,12 +317,12 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-02T09:36:21.403Z",
+      "fetched_at": "2026-12-03T13:59:08.226Z",
       "count": 20,
       "items": [
         {
           "id": "2252",
-          "title": "바이오생활전공실험2 교과 안내 및 신청 공고 New",
+          "title": "바이오생활전공실험2 교과 안내 및 신청 공고",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2252",
           "date": "2026-12-02",
           "category": "학사",
@@ -488,7 +488,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-02T09:36:23.284Z",
+      "fetched_at": "2026-12-03T13:59:09.598Z",
       "count": 0,
       "items": []
     }
