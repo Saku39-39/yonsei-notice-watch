@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:41:22.942Z",
+  "generated_at": "2026-12-07T04:53:17.860Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-06T23:41:16.387Z",
+      "fetched_at": "2026-12-07T04:53:12.524Z",
       "count": 17,
       "items": [
         {
@@ -154,7 +154,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-06T23:41:19.479Z",
+      "fetched_at": "2026-12-07T04:53:14.069Z",
       "count": 20,
       "items": [
         {
@@ -254,6 +254,22 @@
           "pinned": true
         },
         {
+          "id": "486459",
+          "title": "2027학년도 1학기 AI융합심화전공 신청 안내",
+          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486459&article.offset=0&articleLimit=10",
+          "date": "2026-12-07",
+          "category": null,
+          "pinned": false
+        },
+        {
+          "id": "486453",
+          "title": "2027학년도 1학기 캠퍼스내/졸업예정자 복수전공, 융복합전공(연계,융합전공) 신청 안내",
+          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486453&article.offset=0&articleLimit=10",
+          "date": "2026-12-07",
+          "category": null,
+          "pinned": false
+        },
+        {
           "id": "486076",
           "title": "[정보통신처 학사정보팀] 연세포털 로그인 2차 인증 시행 안내(12. 7.(월) 13:00~)",
           "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486076&article.offset=0&articleLimit=10",
@@ -300,22 +316,6 @@
           "date": "2026-11-06",
           "category": null,
           "pinned": false
-        },
-        {
-          "id": "482859",
-          "title": "제13차 그린라운드테이블(10. 28.(수) 14:00 ~ 17:00)",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=482859&article.offset=0&articleLimit=10",
-          "date": "2026-10-22",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "482390",
-          "title": "AI 기반 한국어 학습지원 프로그램 'TOPIK-ON' 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=482390&article.offset=0&articleLimit=10",
-          "date": "2026-10-16",
-          "category": null,
-          "pinned": false
         }
       ]
     },
@@ -325,7 +325,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-06T23:41:21.451Z",
+      "fetched_at": "2026-12-07T04:53:15.989Z",
       "count": 20,
       "items": [
         {
@@ -496,7 +496,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-06T23:41:22.941Z",
+      "fetched_at": "2026-12-07T04:53:17.859Z",
       "count": 0,
       "items": []
     }
