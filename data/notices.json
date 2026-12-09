@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:19:33.154Z",
+  "generated_at": "2026-12-09T02:57:48.569Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-08T17:18:59.547Z",
+      "fetched_at": "2026-12-09T02:57:40.807Z",
       "count": 17,
       "items": [
         {
@@ -154,7 +154,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-08T17:19:02.100Z",
+      "fetched_at": "2026-12-09T02:57:45.831Z",
       "count": 20,
       "items": [
         {
@@ -324,11 +324,171 @@
       "site_name": "글로벌인재대학(GLC) 전체공지",
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
-      "status": "error",
-      "fetched_at": "2026-12-08T17:19:32.103Z",
-      "error": "This operation was aborted",
-      "count": 0,
-      "items": []
+      "status": "ok",
+      "fetched_at": "2026-12-09T02:57:47.559Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "2252",
+          "title": "바이오생활전공실험2 교과 안내 및 신청 공고",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2252",
+          "date": "2026-12-02",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2248",
+          "title": "외국인 GLC 학생의 전공진입을 위한 한국어성적 제출 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2248",
+          "date": "2026-11-24",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2247",
+          "title": "2027학년도 1학기 글로벌인재대학 전공신청 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2247",
+          "date": "2026-11-24",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2242",
+          "title": "2026-2학기 GLC Movie Night 참가 신청 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2242",
+          "date": "2026-11-19",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "2237",
+          "title": "2027학년도 1학기 재입학 전형 요강 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2237",
+          "date": "2026-11-17",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2205",
+          "title": "GLD 연세장학금 및 자유장학금 신청 안내 [2027-1 학비 감면 재정보조장학금]",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2205",
+          "date": "2026-10-23",
+          "category": "장학",
+          "pinned": true
+        },
+        {
+          "id": "2187",
+          "title": "2027학년도 1학기 캠퍼스내 소속변경 전형 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2187",
+          "date": "2026-10-12",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2153",
+          "title": "글쓰기 대면지도 신청 방법 변경 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2153",
+          "date": "2026-08-27",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "2074",
+          "title": "전공 진입 및 졸업 요건 안내(부모 모두 외국인인 외국인 학생)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2074",
+          "date": "2026-05-06",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "2024",
+          "title": "[국제처] 외국인 학위과정 유학생 민간단체보험 제도 안내 (KOR/ENG/CHN/JPN)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2024",
+          "date": "2026-03-10",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "1893",
+          "title": "GLC 신입생을 위한 온라인 튜터링 동영상 강의 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=1893",
+          "date": "2025-08-13",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "1748",
+          "title": "GLC 학술 한국어 쓰기 동영상 강의 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=1748",
+          "date": "2025-03-17",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "1701",
+          "title": "글로벌기초교육학부(GBED) 교양과목 이수 요건",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=1701",
+          "date": "2024-12-19",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2251",
+          "title": "[대한상공회의소] 마이크로소프트 정보보안 전문가 양성과정 교육생 모집",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2251",
+          "date": "2026-11-30",
+          "category": "일반",
+          "pinned": false
+        },
+        {
+          "id": "2250",
+          "title": "[한국농어촌희망재단] 2027년 1학기 농림축산식품부 대학장학금 선발안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2250",
+          "date": "2026-11-27",
+          "category": "장학",
+          "pinned": false
+        },
+        {
+          "id": "2249",
+          "title": "Adobe Sales Inbound 홍콩 / 대만 영업 담당자 (Adobe 香港／臺灣地區銷售代表（電話銷售）)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2249",
+          "date": "2026-11-27",
+          "category": "취업",
+          "pinned": false
+        },
+        {
+          "id": "2246",
+          "title": "과학토크콘서트 「노벨의 지평선」 개최 안내(12/11(금))",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2246",
+          "date": "2026-11-23",
+          "category": "일반",
+          "pinned": false
+        },
+        {
+          "id": "2245",
+          "title": "벤처파크 Vol. 10, Beyond AI 기술이 현실을 바꾸는 순간 – 스타트업을 위한 강연 및 네트워킹 (11.26.(목)) 행사 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2245",
+          "date": "2026-11-23",
+          "category": "일반",
+          "pinned": false
+        },
+        {
+          "id": "2244",
+          "title": "[바이오던스] 글로벌 인플루언서 마케팅 파트타이머 채용 공고",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2244",
+          "date": "2026-11-23",
+          "category": "취업",
+          "pinned": false
+        },
+        {
+          "id": "2243",
+          "title": "2026 연세노벨위크 행사 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2243",
+          "date": "2026-11-20",
+          "category": "일반",
+          "pinned": false
+        }
+      ]
     },
     {
       "site_id": "ysgsa",
@@ -336,7 +496,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-08T17:19:33.154Z",
+      "fetched_at": "2026-12-09T02:57:48.569Z",
       "count": 0,
       "items": []
     }
