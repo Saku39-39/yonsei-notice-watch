@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:57:48.569Z",
+  "generated_at": "2026-12-09T19:31:22.844Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-09T02:57:40.807Z",
+      "fetched_at": "2026-12-09T19:31:18.010Z",
       "count": 17,
       "items": [
         {
@@ -65,6 +65,14 @@
           "date": "2023-04-18",
           "category": null,
           "pinned": true
+        },
+        {
+          "id": "486686",
+          "title": "[수업] 2026-2학기 대학원 기말 강의평가 실시 안내 (2026 Fall Semester Course Evaluations)",
+          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486686&article.offset=0&articleLimit=10",
+          "date": "2026-12-09",
+          "category": null,
+          "pinned": false
         },
         {
           "id": "486005",
@@ -137,14 +145,6 @@
           "date": "2026-10-29",
           "category": null,
           "pinned": false
-        },
-        {
-          "id": "483322",
-          "title": "[대학원 혁신] 외국인 대학원생을 위한 기업 HR 인사 전문가 초청 취업진로 특강 / Invited Lecture for International Students: Meet the HR Professionals",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=483322&article.offset=0&articleLimit=10",
-          "date": "2026-10-27",
-          "category": null,
-          "pinned": false
         }
       ]
     },
@@ -154,7 +154,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-09T02:57:45.831Z",
+      "fetched_at": "2026-12-09T19:31:20.001Z",
       "count": 20,
       "items": [
         {
@@ -325,9 +325,25 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-09T02:57:47.559Z",
+      "fetched_at": "2026-12-09T19:31:21.804Z",
       "count": 20,
       "items": [
+        {
+          "id": "2254",
+          "title": "test New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2254",
+          "date": "2026-12-09",
+          "category": "채용",
+          "pinned": true
+        },
+        {
+          "id": "2253",
+          "title": "2026학년도 겨울학기 GLC행정팀 근로장학생(자체) 모집 공고 New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2253",
+          "date": "2026-12-09",
+          "category": "장학",
+          "pinned": true
+        },
         {
           "id": "2252",
           "title": "바이오생활전공실험2 교과 안내 및 신청 공고",
@@ -471,22 +487,6 @@
           "date": "2026-11-23",
           "category": "일반",
           "pinned": false
-        },
-        {
-          "id": "2244",
-          "title": "[바이오던스] 글로벌 인플루언서 마케팅 파트타이머 채용 공고",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2244",
-          "date": "2026-11-23",
-          "category": "취업",
-          "pinned": false
-        },
-        {
-          "id": "2243",
-          "title": "2026 연세노벨위크 행사 안내",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2243",
-          "date": "2026-11-20",
-          "category": "일반",
-          "pinned": false
         }
       ]
     },
@@ -496,7 +496,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-09T02:57:48.569Z",
+      "fetched_at": "2026-12-09T19:31:22.844Z",
       "count": 0,
       "items": []
     }
