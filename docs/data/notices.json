@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:53:51.357Z",
+  "generated_at": "2026-12-11T22:32:58.753Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,8 +7,8 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-11T04:53:42.004Z",
-      "count": 17,
+      "fetched_at": "2026-12-11T22:32:50.834Z",
+      "count": 18,
       "items": [
         {
           "id": "486349",
@@ -55,6 +55,14 @@
           "title": "[공지] [기타] 2026년 연세대학교 대학원 기관토플 시행 안내",
           "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=462347&article.offset=0&articleLimit=10",
           "date": "2026-01-08",
+          "category": null,
+          "pinned": true
+        },
+        {
+          "id": "461430",
+          "title": "[공지] [장학] [미래캠퍼스] 2026학년도 2학기 동행장학금 관련 안내",
+          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=461430&article.offset=0&articleLimit=10",
+          "date": "2025-12-18",
           "category": null,
           "pinned": true
         },
@@ -154,7 +162,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-11T04:53:45.837Z",
+      "fetched_at": "2026-12-11T22:32:54.838Z",
       "count": 20,
       "items": [
         {
@@ -325,7 +333,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-11T04:53:47.566Z",
+      "fetched_at": "2026-12-11T22:32:56.759Z",
       "count": 20,
       "items": [
         {
@@ -449,8 +457,16 @@
           "pinned": true
         },
         {
+          "id": "2256",
+          "title": "2026 과학기술문화 컨퍼런스 「AI 시대의 과학연구, 인간의 역할은 어디까지인가?」 (12. 16.(수) 코엑스) New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2256",
+          "date": "2026-12-11",
+          "category": "일반",
+          "pinned": false
+        },
+        {
           "id": "2255",
-          "title": "[청년취업사관학교] AI⁺ Academy 교육생 모집 안내 New",
+          "title": "[청년취업사관학교] AI⁺ Academy 교육생 모집 안내",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2255",
           "date": "2026-12-10",
           "category": "취업",
@@ -479,14 +495,6 @@
           "date": "2026-11-27",
           "category": "취업",
           "pinned": false
-        },
-        {
-          "id": "2246",
-          "title": "과학토크콘서트 「노벨의 지평선」 개최 안내(12/11(금))",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2246",
-          "date": "2026-11-23",
-          "category": "일반",
-          "pinned": false
         }
       ]
     },
@@ -496,7 +504,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-11T04:53:51.357Z",
+      "fetched_at": "2026-12-11T22:32:58.753Z",
       "count": 0,
       "items": []
     }
