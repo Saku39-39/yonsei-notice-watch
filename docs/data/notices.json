@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:32:58.753Z",
+  "generated_at": "2026-12-12T12:41:39.744Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-11T22:32:50.834Z",
+      "fetched_at": "2026-12-12T12:41:33.130Z",
       "count": 18,
       "items": [
         {
@@ -162,7 +162,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-11T22:32:54.838Z",
+      "fetched_at": "2026-12-12T12:41:35.955Z",
       "count": 20,
       "items": [
         {
@@ -333,7 +333,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-11T22:32:56.759Z",
+      "fetched_at": "2026-12-12T12:41:38.616Z",
       "count": 20,
       "items": [
         {
@@ -458,7 +458,7 @@
         },
         {
           "id": "2256",
-          "title": "2026 과학기술문화 컨퍼런스 「AI 시대의 과학연구, 인간의 역할은 어디까지인가?」 (12. 16.(수) 코엑스) New",
+          "title": "2026 과학기술문화 컨퍼런스 「AI 시대의 과학연구, 인간의 역할은 어디까지인가?」 (12. 16.(수) 코엑스)",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2256",
           "date": "2026-12-11",
           "category": "일반",
@@ -504,7 +504,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-11T22:32:58.753Z",
+      "fetched_at": "2026-12-12T12:41:39.744Z",
       "count": 0,
       "items": []
     }
