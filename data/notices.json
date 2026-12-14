@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:08:04.285Z",
+  "generated_at": "2026-12-14T02:46:11.248Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-13T07:07:58.993Z",
+      "fetched_at": "2026-12-14T02:46:06.683Z",
       "count": 18,
       "items": [
         {
@@ -162,7 +162,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-13T07:08:01.089Z",
+      "fetched_at": "2026-12-14T02:46:08.100Z",
       "count": 20,
       "items": [
         {
@@ -333,7 +333,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-13T07:08:02.665Z",
+      "fetched_at": "2026-12-14T02:46:09.938Z",
       "count": 20,
       "items": [
         {
@@ -398,14 +398,6 @@
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2205",
           "date": "2026-10-23",
           "category": "장학",
-          "pinned": true
-        },
-        {
-          "id": "2187",
-          "title": "2027학년도 1학기 캠퍼스내 소속변경 전형 안내",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2187",
-          "date": "2026-10-12",
-          "category": "학사",
           "pinned": true
         },
         {
@@ -495,6 +487,14 @@
           "date": "2026-11-27",
           "category": "취업",
           "pinned": false
+        },
+        {
+          "id": "2246",
+          "title": "과학토크콘서트 「노벨의 지평선」 개최 안내(12/11(금))",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2246",
+          "date": "2026-11-23",
+          "category": "일반",
+          "pinned": false
         }
       ]
     },
@@ -504,7 +504,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-13T07:08:04.285Z",
+      "fetched_at": "2026-12-14T02:46:11.248Z",
       "count": 0,
       "items": []
     }
