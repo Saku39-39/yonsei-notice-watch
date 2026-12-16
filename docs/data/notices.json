@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:17:47.848Z",
+  "generated_at": "2026-12-16T08:12:19.303Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,9 +7,17 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-15T17:17:41.987Z",
-      "count": 18,
+      "fetched_at": "2026-12-16T08:12:12.105Z",
+      "count": 19,
       "items": [
+        {
+          "id": "487105",
+          "title": "[공지] [논문] 연구논문의 올바른 저자표시에 관한 권고사항 배포",
+          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=487105&article.offset=0&articleLimit=10",
+          "date": "2026-12-16",
+          "category": null,
+          "pinned": true
+        },
         {
           "id": "486968",
           "title": "[공지] [기타] 2026학년도 겨울 외국인 대학원생 학사-문화 연계 한국 문화체험 참가자 모집 안내 2026 Winter Cultural Exploration Tour for International Graduate Students",
@@ -162,7 +170,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-15T17:17:44.454Z",
+      "fetched_at": "2026-12-16T08:12:15.342Z",
       "count": 20,
       "items": [
         {
@@ -333,9 +341,17 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-15T17:17:46.053Z",
+      "fetched_at": "2026-12-16T08:12:17.533Z",
       "count": 20,
       "items": [
+        {
+          "id": "2263",
+          "title": "2027학년도 1학기 연세대학교 글로벌인재대학 강사 채용공고(국제통상전공) New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2263",
+          "date": "2026-12-16",
+          "category": "채용",
+          "pinned": true
+        },
         {
           "id": "2261",
           "title": "2027학년도 1학기 AI융합심화전공 신청 안내 New",
@@ -377,14 +393,6 @@
           "pinned": true
         },
         {
-          "id": "2252",
-          "title": "바이오생활전공실험2 교과 안내 및 신청 공고",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2252",
-          "date": "2026-12-02",
-          "category": "학사",
-          "pinned": true
-        },
-        {
           "id": "2248",
           "title": "외국인 GLC 학생의 전공진입을 위한 한국어성적 제출 안내",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2248",
@@ -414,14 +422,6 @@
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2237",
           "date": "2026-11-17",
           "category": "학사",
-          "pinned": true
-        },
-        {
-          "id": "2205",
-          "title": "GLD 연세장학금 및 자유장학금 신청 안내 [2027-1 학비 감면 재정보조장학금]",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2205",
-          "date": "2026-10-23",
-          "category": "장학",
           "pinned": true
         },
         {
@@ -495,6 +495,14 @@
           "date": "2026-12-10",
           "category": "취업",
           "pinned": false
+        },
+        {
+          "id": "2252",
+          "title": "바이오생활전공실험2 교과 안내 및 신청 공고",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2252",
+          "date": "2026-12-02",
+          "category": "학사",
+          "pinned": false
         }
       ]
     },
@@ -504,7 +512,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-15T17:17:47.848Z",
+      "fetched_at": "2026-12-16T08:12:19.302Z",
       "count": 0,
       "items": []
     }
