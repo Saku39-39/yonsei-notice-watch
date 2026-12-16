@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:12:19.303Z",
+  "generated_at": "2026-12-16T20:29:41.831Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-16T08:12:12.105Z",
+      "fetched_at": "2026-12-16T20:29:36.917Z",
       "count": 19,
       "items": [
         {
@@ -170,7 +170,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-16T08:12:15.342Z",
+      "fetched_at": "2026-12-16T20:29:38.072Z",
       "count": 20,
       "items": [
         {
@@ -341,7 +341,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-16T08:12:17.533Z",
+      "fetched_at": "2026-12-16T20:29:40.245Z",
       "count": 20,
       "items": [
         {
@@ -354,7 +354,7 @@
         },
         {
           "id": "2261",
-          "title": "2027학년도 1학기 AI융합심화전공 신청 안내 New",
+          "title": "2027학년도 1학기 AI융합심화전공 신청 안내",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2261",
           "date": "2026-12-15",
           "category": null,
@@ -362,7 +362,7 @@
         },
         {
           "id": "2259",
-          "title": "2027학년도 1학기 캠퍼스내 융복합전공 신청 안내 (연계전공/융합전공) New",
+          "title": "2027학년도 1학기 캠퍼스내 융복합전공 신청 안내 (연계전공/융합전공)",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2259",
           "date": "2026-12-15",
           "category": null,
@@ -370,7 +370,7 @@
         },
         {
           "id": "2258",
-          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내 New",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2258",
           "date": "2026-12-15",
           "category": null,
@@ -512,7 +512,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-16T08:12:19.302Z",
+      "fetched_at": "2026-12-16T20:29:41.831Z",
       "count": 0,
       "items": []
     }
