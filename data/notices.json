@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:59:19.717Z",
+  "generated_at": "2026-12-17T17:39:50.648Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,8 +7,8 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-17T11:59:15.139Z",
-      "count": 19,
+      "fetched_at": "2026-12-17T17:39:44.766Z",
+      "count": 18,
       "items": [
         {
           "id": "487105",
@@ -23,14 +23,6 @@
           "title": "[공지] [기타] 2026학년도 겨울 외국인 대학원생 학사-문화 연계 한국 문화체험 참가자 모집 안내 2026 Winter Cultural Exploration Tour for International Graduate Students",
           "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486968&article.offset=0&articleLimit=10",
           "date": "2026-12-14",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "486349",
-          "title": "[공지] [기타] [진로지원]대학원생 커리어 멘토링 <대학원에서 미국포닥까지: 하버드 연구자로 살아가기> 안내 (12/22, 10:00~)",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486349&article.offset=0&articleLimit=10",
-          "date": "2026-12-04",
           "category": null,
           "pinned": true
         },
@@ -99,6 +91,14 @@
           "pinned": false
         },
         {
+          "id": "486349",
+          "title": "[기타] [진로지원]대학원생 커리어 멘토링 <대학원에서 미국포닥까지: 하버드 연구자로 살아가기> 안내 (12/22, 10:00~)",
+          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486349&article.offset=0&articleLimit=10",
+          "date": "2026-12-04",
+          "category": null,
+          "pinned": false
+        },
+        {
           "id": "486005",
           "title": "[논문] 「제11회 국민노후보장패널조사 학술대회」연구계획서 공모",
           "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486005&article.offset=0&articleLimit=10",
@@ -153,14 +153,6 @@
           "date": "2026-11-09",
           "category": null,
           "pinned": false
-        },
-        {
-          "id": "483624",
-          "title": "[기타] [진로지원]대학원 멘토 초청 커리어 멘토링 <스타트업의 A to Z> 안내 (11/18, 12:00~)",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=483624&article.offset=0&articleLimit=10",
-          "date": "2026-11-02",
-          "category": null,
-          "pinned": false
         }
       ]
     },
@@ -170,7 +162,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-17T11:59:16.928Z",
+      "fetched_at": "2026-12-17T17:39:46.495Z",
       "count": 20,
       "items": [
         {
@@ -341,7 +333,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-17T11:59:18.562Z",
+      "fetched_at": "2026-12-17T17:39:48.761Z",
       "count": 20,
       "items": [
         {
@@ -512,7 +504,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-17T11:59:19.716Z",
+      "fetched_at": "2026-12-17T17:39:50.647Z",
       "count": 0,
       "items": []
     }
