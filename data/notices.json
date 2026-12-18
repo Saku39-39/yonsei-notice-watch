@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:56:19.408Z",
+  "generated_at": "2026-12-18T11:42:01.971Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-18T02:56:12.797Z",
+      "fetched_at": "2026-12-18T11:41:57.785Z",
       "count": 18,
       "items": [
         {
@@ -73,6 +73,14 @@
           "date": "2023-04-18",
           "category": null,
           "pinned": true
+        },
+        {
+          "id": "487677",
+          "title": "[기타] 연세대학교 총장실 시간제근로자 채용 공고",
+          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=487677&article.offset=0&articleLimit=10",
+          "date": "2026-12-18",
+          "category": null,
+          "pinned": false
         },
         {
           "id": "486803",
@@ -145,14 +153,6 @@
           "date": "2026-11-09",
           "category": null,
           "pinned": false
-        },
-        {
-          "id": "484180",
-          "title": "[기타] [진로지원]대학원 멘토 초청 커리어 특강 <인지과학 석사에서 UX 실무자까지> 안내 (11/25, 11:00~)",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=484180&article.offset=0&articleLimit=10",
-          "date": "2026-11-09",
-          "category": null,
-          "pinned": false
         }
       ]
     },
@@ -162,7 +162,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-18T02:56:14.898Z",
+      "fetched_at": "2026-12-18T11:41:59.024Z",
       "count": 20,
       "items": [
         {
@@ -333,7 +333,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-18T02:56:16.746Z",
+      "fetched_at": "2026-12-18T11:42:01.014Z",
       "count": 20,
       "items": [
         {
@@ -504,7 +504,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-18T02:56:19.408Z",
+      "fetched_at": "2026-12-18T11:42:01.971Z",
       "count": 0,
       "items": []
     }
