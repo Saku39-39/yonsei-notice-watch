@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:53:30.464Z",
+  "generated_at": "2026-12-24T12:53:17.963Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,9 +7,17 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-24T03:53:26.724Z",
-      "count": 18,
+      "fetched_at": "2026-12-24T12:53:13.569Z",
+      "count": 19,
       "items": [
+        {
+          "id": "488148",
+          "title": "[공지] [입학] 2027학년도 전기 일반대학원(미래캠퍼스) 특별전형 원서접수 및 서류(PDF파일) 제출 안내",
+          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=488148&article.offset=0&articleLimit=10",
+          "date": "2026-12-24",
+          "category": null,
+          "pinned": true
+        },
         {
           "id": "487105",
           "title": "[공지] [논문] 연구논문의 올바른 저자표시에 관한 권고사항 배포",
@@ -162,7 +170,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "ok",
-      "fetched_at": "2026-12-24T03:53:28.072Z",
+      "fetched_at": "2026-12-24T12:53:15.255Z",
       "count": 20,
       "items": [
         {
@@ -333,7 +341,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-24T03:53:29.522Z",
+      "fetched_at": "2026-12-24T12:53:17.157Z",
       "count": 20,
       "items": [
         {
@@ -504,9 +512,19 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-24T03:53:30.464Z",
-      "count": 0,
-      "items": []
+      "fetched_at": "2026-12-24T12:53:17.963Z",
+      "count": 1,
+      "items": [
+        {
+          "id": "ha7f3f57b",
+          "title": "공통",
+          "url": "https://ysgsa.yonsei.ac.kr/notice1?category=CN8iVQ4T1z",
+          "date": "2027-01-06",
+          "category": null,
+          "pinned": true,
+          "confidence": "low"
+        }
+      ]
     }
   ]
 }
