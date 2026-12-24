@@ -1,339 +1,27 @@
 {
-  "generated_at": "2026-12-24T12:53:17.963Z",
+  "generated_at": "2026-12-24T22:17:17.347Z",
   "sites": [
     {
       "site_id": "graduate",
       "site_name": "대학원 교내공지",
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
-      "status": "ok",
-      "fetched_at": "2026-12-24T12:53:13.569Z",
-      "count": 19,
-      "items": [
-        {
-          "id": "488148",
-          "title": "[공지] [입학] 2027학년도 전기 일반대학원(미래캠퍼스) 특별전형 원서접수 및 서류(PDF파일) 제출 안내",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=488148&article.offset=0&articleLimit=10",
-          "date": "2026-12-24",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "487105",
-          "title": "[공지] [논문] 연구논문의 올바른 저자표시에 관한 권고사항 배포",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=487105&article.offset=0&articleLimit=10",
-          "date": "2026-12-16",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "486968",
-          "title": "[공지] [기타] 2026학년도 겨울 외국인 대학원생 학사-문화 연계 한국 문화체험 참가자 모집 안내 2026 Winter Cultural Exploration Tour for International Graduate Students",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486968&article.offset=0&articleLimit=10",
-          "date": "2026-12-14",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "485673",
-          "title": "[공지] [졸업] 2027학년도 상반기(2월) 국내 신규박사학위 취득자 조사",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=485673&article.offset=0&articleLimit=10",
-          "date": "2026-11-25",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "477970",
-          "title": "[공지] [기타] 2026-2학기 대학원혁신 Y-ARF 대학원생 우수 학술논문 게재료 지원사업 시행 안내",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=477970&article.offset=0&articleLimit=10",
-          "date": "2026-09-01",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "476482",
-          "title": "[공지] [기타] 연세메일 신청 방법 안내 / Yonsei Email Account Application Guide",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=476482&article.offset=0&articleLimit=10",
-          "date": "2026-08-13",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "476459",
-          "title": "[공지] [논문] 2026학년도 2학기 학위논문 연구계획서 제출 및 논문심사 일정 안내",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=476459&article.offset=0&articleLimit=10",
-          "date": "2026-08-12",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "462347",
-          "title": "[공지] [기타] 2026년 연세대학교 대학원 기관토플 시행 안내",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=462347&article.offset=0&articleLimit=10",
-          "date": "2026-01-08",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "164637",
-          "title": "[공지] [입학] 일반대학원 학과 및 전공 소개자료 [첨부파일 참고]",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=164637&article.offset=0&articleLimit=10",
-          "date": "2023-04-18",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "487677",
-          "title": "[기타] 연세대학교 총장실 시간제근로자 채용 공고",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=487677&article.offset=0&articleLimit=10",
-          "date": "2026-12-18",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "486803",
-          "title": "[기타] [진로지원]대학원 멘토 초청 커리어 특강 <미국에서 심리학 연구자로 살아가기: 대학원 지원, 유학 생활 그리고 포닥> 안내 (12/29, 10:00~)",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486803&article.offset=0&articleLimit=10",
-          "date": "2026-12-11",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "486686",
-          "title": "[수업] 2026-2학기 대학원 기말 강의평가 실시 안내 (2026 Fall Semester Course Evaluations)",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486686&article.offset=0&articleLimit=10",
-          "date": "2026-12-09",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "486349",
-          "title": "[기타] [진로지원]대학원생 커리어 멘토링 <대학원에서 미국포닥까지: 하버드 연구자로 살아가기> 안내 (12/22, 10:00~)",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486349&article.offset=0&articleLimit=10",
-          "date": "2026-12-04",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "486005",
-          "title": "[논문] 「제11회 국민노후보장패널조사 학술대회」연구계획서 공모",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=486005&article.offset=0&articleLimit=10",
-          "date": "2026-12-01",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "485294",
-          "title": "[기타] 2026 연세노벨위크 안내",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=485294&article.offset=0&articleLimit=10",
-          "date": "2026-11-20",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "484877",
-          "title": "[기타] 2026 연세노벨위크 문학심포지엄 개최 안내",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=484877&article.offset=0&articleLimit=10",
-          "date": "2026-11-17",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "484531",
-          "title": "[기타] [진로지원]대학원생 커리어 멘토링 <연세대 박사에서 중국대학 취업까지: 실제 경험과 준비 노하우> 안내 (11/30, 10:00~)",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=484531&article.offset=0&articleLimit=10",
-          "date": "2026-11-12",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "484210",
-          "title": "[기타] 연세대학교 총장실 시간제근로자 채용 공고",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=484210&article.offset=0&articleLimit=10",
-          "date": "2026-11-09",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "484202",
-          "title": "[기타] '제26회 윤동주 시문학상' 공모 안내",
-          "url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do?mode=view&articleNo=484202&article.offset=0&articleLimit=10",
-          "date": "2026-11-09",
-          "category": null,
-          "pinned": false
-        }
-      ]
+      "status": "error",
+      "fetched_at": "2026-12-24T22:17:03.657Z",
+      "error": "fetch failed",
+      "count": 0,
+      "items": []
     },
     {
       "site_id": "socsci",
       "site_name": "사회과학대학 공지사항",
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
-      "status": "ok",
-      "fetched_at": "2026-12-24T12:53:15.255Z",
-      "count": 20,
-      "items": [
-        {
-          "id": "487965",
-          "title": "[공지] 신규 전자출결시스템 오픈 및 이용 안내(학생용)",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=487965&article.offset=0&articleLimit=10",
-          "date": "2026-12-22",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "451529",
-          "title": "[공지] 장기미개설 과목에 대한 대체재수강 제도 시행 안내(매 학기 수강신청 확인 및 변경기간 종료 후 2주간 (계절학기에는 신청 불가)",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=451529&article.offset=0&articleLimit=10",
-          "date": "2025-07-24",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "448211",
-          "title": "[공지] 생성형 AI 활용 가이드라인 ver 1.0 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=448211&article.offset=0&articleLimit=10",
-          "date": "2025-06-04",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "213367",
-          "title": "[공지] [필독] 사회과학대학 대관 요청 전 확인 사항 안내 (연희관, 빌링슬리관)",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=213367&article.offset=0&articleLimit=10",
-          "date": "2024-10-16",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "211305",
-          "title": "[공지] 2026-1학기 (최)우등상 및 지난 학위증 수령 관련 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=211305&article.offset=0&articleLimit=10",
-          "date": "2024-09-19",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "210315",
-          "title": "[공지] [졸업요건] 학사포탈 졸업자가진단 점검 시 참고사항",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=210315&article.offset=0&articleLimit=10",
-          "date": "2024-09-05",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "209012",
-          "title": "[공지] [중요] SOS4003 \"파이썬을이용한온라인데이터분석\" 관련 공지 (기존 SOS2003 수강자)",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=209012&article.offset=0&articleLimit=10",
-          "date": "2024-08-19",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "179015",
-          "title": "[공지] 사회과학대학 AI융합심화전공 교과과정 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=179015&article.offset=0&articleLimit=10",
-          "date": "2023-12-06",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "176574",
-          "title": "[공지] 사회과학대학 인증 발급 기준 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=176574&article.offset=0&articleLimit=10",
-          "date": "2023-10-23",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "167092",
-          "title": "[공지] 연세대학교 온라인 폭력예방교육 이수 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=167092&article.offset=0&articleLimit=10",
-          "date": "2023-05-26",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "121788",
-          "title": "[공지] [졸업요건] 사회과학대학 공통과목(SOS) 전공과목 인정 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=121788&article.offset=0&articleLimit=10",
-          "date": "2021-06-21",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "107410",
-          "title": "[공지] 사회과학대학 데이터사회과학과정 인증제 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=107410&article.offset=0&articleLimit=10",
-          "date": "2020-11-26",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "104451",
-          "title": "[공지] 사회과학대학 법제과정 인증제 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=104451&article.offset=0&articleLimit=10",
-          "date": "2020-09-29",
-          "category": null,
-          "pinned": true
-        },
-        {
-          "id": "486459",
-          "title": "2027학년도 1학기 AI융합심화전공 신청 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486459&article.offset=0&articleLimit=10",
-          "date": "2026-12-07",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "486453",
-          "title": "2027학년도 1학기 캠퍼스내/졸업예정자 복수전공, 융복합전공(연계,융합전공) 신청 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486453&article.offset=0&articleLimit=10",
-          "date": "2026-12-07",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "486076",
-          "title": "[정보통신처 학사정보팀] 연세포털 로그인 2차 인증 시행 안내(12. 7.(월) 13:00~)",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486076&article.offset=0&articleLimit=10",
-          "date": "2026-12-02",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "486023",
-          "title": "[모집 공고] 2027학년도 1학기 일반대학원 사회복지정책협동과정 강사 채용공고",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=486023&article.offset=0&articleLimit=10",
-          "date": "2026-12-01",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "485575",
-          "title": "2027학년도 1학기 학생설계전공 신청 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=485575&article.offset=0&articleLimit=10",
-          "date": "2026-11-24",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "484803",
-          "title": "2026 연세노벨위크 문학심포지엄 홍보 협조 요청",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=484803&article.offset=0&articleLimit=10",
-          "date": "2026-11-17",
-          "category": null,
-          "pinned": false
-        },
-        {
-          "id": "484648",
-          "title": "2027학년도 1학기 재입학 전형 안내",
-          "url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do?mode=view&articleNo=484648&article.offset=0&articleLimit=10",
-          "date": "2026-11-16",
-          "category": null,
-          "pinned": false
-        }
-      ]
+      "status": "error",
+      "fetched_at": "2026-12-24T22:17:14.151Z",
+      "error": "fetch failed",
+      "count": 0,
+      "items": []
     },
     {
       "site_id": "glc",
@@ -341,7 +29,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-24T12:53:17.157Z",
+      "fetched_at": "2026-12-24T22:17:15.341Z",
       "count": 20,
       "items": [
         {
@@ -512,7 +200,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-24T12:53:17.963Z",
+      "fetched_at": "2026-12-24T22:17:17.347Z",
       "count": 1,
       "items": [
         {
