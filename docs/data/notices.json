@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:45:03.203Z",
+  "generated_at": "2026-12-25T22:15:45.056Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-25T12:44:49.021Z",
+      "fetched_at": "2026-12-25T22:15:30.363Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -18,7 +18,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-25T12:44:59.518Z",
+      "fetched_at": "2026-12-25T22:15:40.859Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -29,7 +29,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-25T12:45:01.991Z",
+      "fetched_at": "2026-12-25T22:15:43.320Z",
       "count": 20,
       "items": [
         {
@@ -200,7 +200,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-25T12:45:03.202Z",
+      "fetched_at": "2026-12-25T22:15:45.056Z",
       "count": 1,
       "items": [
         {
