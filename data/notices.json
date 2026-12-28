@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:39:16.573Z",
+  "generated_at": "2026-12-28T14:58:04.017Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-28T03:39:00.082Z",
+      "fetched_at": "2026-12-28T14:57:49.535Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -18,7 +18,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-28T03:39:10.580Z",
+      "fetched_at": "2026-12-28T14:58:00.028Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -29,12 +29,12 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-28T03:39:15.222Z",
+      "fetched_at": "2026-12-28T14:58:02.173Z",
       "count": 20,
       "items": [
         {
           "id": "2264",
-          "title": "2027학년도 2학기 GLC 교환학생 모집(~1/4(월))",
+          "title": "2027학년도 2학기 GLC 교환학생 모집(~1/10(일))",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2264",
           "date": "2026-12-17",
           "category": "일반",
@@ -74,7 +74,7 @@
         },
         {
           "id": "2248",
-          "title": "외국인 GLC 학생의 전공진입을 위한 한국어성적 제출 안내",
+          "title": "외국인 GLC 학생의 전공진입을 위한 한국어성적 제출 안내 (2026. 12. 28. 추가 안내)",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2248",
           "date": "2026-11-24",
           "category": "학사",
@@ -82,7 +82,7 @@
         },
         {
           "id": "2247",
-          "title": "2027학년도 1학기 글로벌인재대학 전공신청 안내",
+          "title": "2027학년도 1학기 글로벌인재대학 전공신청 안내 (2026. 12. 28. 추가 안내)",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2247",
           "date": "2026-11-24",
           "category": "학사",
@@ -145,6 +145,14 @@
           "pinned": true
         },
         {
+          "id": "2267",
+          "title": "2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 일정 변경 안내 New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2267",
+          "date": "2026-12-28",
+          "category": "일반",
+          "pinned": false
+        },
+        {
           "id": "2265",
           "title": "[27년1월까지] 라엘코리아 인턴채용공고(정규직전환)",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2265",
@@ -183,14 +191,6 @@
           "date": "2026-12-09",
           "category": "채용",
           "pinned": false
-        },
-        {
-          "id": "2253",
-          "title": "2026학년도 겨울학기 GLC행정팀 근로장학생(자체) 모집 공고",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2253",
-          "date": "2026-12-09",
-          "category": "장학",
-          "pinned": false
         }
       ]
     },
@@ -200,7 +200,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-28T03:39:16.573Z",
+      "fetched_at": "2026-12-28T14:58:04.016Z",
       "count": 1,
       "items": [
         {
