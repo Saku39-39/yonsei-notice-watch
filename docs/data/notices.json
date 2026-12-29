@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:58:04.017Z",
+  "generated_at": "2026-12-29T01:19:51.671Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-28T14:57:49.535Z",
+      "fetched_at": "2026-12-29T01:19:38.869Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -18,7 +18,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-28T14:58:00.028Z",
+      "fetched_at": "2026-12-29T01:19:49.365Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -29,9 +29,17 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-28T14:58:02.173Z",
+      "fetched_at": "2026-12-29T01:19:50.763Z",
       "count": 20,
       "items": [
+        {
+          "id": "2268",
+          "title": "2027년 2월 학부 졸업신청 최종 확인 및 변경 안내 (Final Application for Changing Graduation Plan in February 2027) New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2268",
+          "date": "2026-12-29",
+          "category": "학사",
+          "pinned": true
+        },
         {
           "id": "2264",
           "title": "2027학년도 2학기 GLC 교환학생 모집(~1/10(일))",
@@ -183,14 +191,6 @@
           "date": "2026-12-10",
           "category": "취업",
           "pinned": false
-        },
-        {
-          "id": "2254",
-          "title": "2027학년도 1학기 연세대학교 글로벌인재대학 비전임교원(겸임교수) 채용공고(2차)",
-          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2254",
-          "date": "2026-12-09",
-          "category": "채용",
-          "pinned": false
         }
       ]
     },
@@ -200,7 +200,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-28T14:58:04.016Z",
+      "fetched_at": "2026-12-29T01:19:51.671Z",
       "count": 1,
       "items": [
         {
