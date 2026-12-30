@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:56:08.323Z",
+  "generated_at": "2026-12-30T13:17:01.826Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-30T03:55:25.850Z",
+      "fetched_at": "2026-12-30T13:16:48.485Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -18,7 +18,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-30T03:55:36.344Z",
+      "fetched_at": "2026-12-30T13:16:58.979Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -28,11 +28,171 @@
       "site_name": "글로벌인재대학(GLC) 전체공지",
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
-      "status": "error",
-      "fetched_at": "2026-12-30T03:56:06.346Z",
-      "error": "This operation was aborted",
-      "count": 0,
-      "items": []
+      "status": "ok",
+      "fetched_at": "2026-12-30T13:17:00.193Z",
+      "count": 20,
+      "items": [
+        {
+          "id": "2270",
+          "title": "정보시스템 이용 중단에 따른 주요 학사운영(성적확인, 정정기간 등) 관련 안내 (12. 30. 업데이트)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2270",
+          "date": "2026-12-29",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2268",
+          "title": "2027년 2월 학부 졸업신청 최종 확인 및 변경 안내 (Final Application for Changing Graduation Plan in February 2027)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2268",
+          "date": "2026-12-29",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2264",
+          "title": "2027학년도 2학기 GLC 교환학생 모집(~1/10(일))",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2264",
+          "date": "2026-12-17",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "2261",
+          "title": "2027학년도 1학기 AI융합심화전공 신청 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2261",
+          "date": "2026-12-15",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2259",
+          "title": "2027학년도 1학기 캠퍼스내 융복합전공 신청 안내 (연계전공/융합전공)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2259",
+          "date": "2026-12-15",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2258",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2258",
+          "date": "2026-12-15",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2248",
+          "title": "외국인 GLC 학생의 전공진입을 위한 한국어성적 제출 안내 (2026. 12. 28. 추가 안내)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2248",
+          "date": "2026-11-24",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2247",
+          "title": "2027학년도 1학기 글로벌인재대학 전공신청 안내 (2026. 12. 28. 추가 안내)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2247",
+          "date": "2026-11-24",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2237",
+          "title": "2027학년도 1학기 재입학 전형 요강 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2237",
+          "date": "2026-11-17",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2153",
+          "title": "글쓰기 대면지도 신청 방법 변경 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2153",
+          "date": "2026-08-27",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "2074",
+          "title": "전공 진입 및 졸업 요건 안내(부모 모두 외국인인 외국인 학생)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2074",
+          "date": "2026-05-06",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "2024",
+          "title": "[국제처] 외국인 학위과정 유학생 민간단체보험 제도 안내 (KOR/ENG/CHN/JPN)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2024",
+          "date": "2026-03-10",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "1893",
+          "title": "GLC 신입생을 위한 온라인 튜터링 동영상 강의 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=1893",
+          "date": "2025-08-13",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "1748",
+          "title": "GLC 학술 한국어 쓰기 동영상 강의 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=1748",
+          "date": "2025-03-17",
+          "category": "일반",
+          "pinned": true
+        },
+        {
+          "id": "1701",
+          "title": "글로벌기초교육학부(GBED) 교양과목 이수 요건",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=1701",
+          "date": "2024-12-19",
+          "category": "학사",
+          "pinned": true
+        },
+        {
+          "id": "2271",
+          "title": "[바이오던스] 북미 리테일 인턴(채용연계형) 채용 공고 New",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2271",
+          "date": "2026-12-30",
+          "category": "취업",
+          "pinned": false
+        },
+        {
+          "id": "2267",
+          "title": "2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 일정 변경 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2267",
+          "date": "2026-12-28",
+          "category": "일반",
+          "pinned": false
+        },
+        {
+          "id": "2265",
+          "title": "[27년1월까지] 라엘코리아 인턴채용공고(정규직전환)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2265",
+          "date": "2026-12-18",
+          "category": "취업",
+          "pinned": false
+        },
+        {
+          "id": "2263",
+          "title": "2027학년도 1학기 연세대학교 글로벌인재대학 강사 채용공고(국제통상전공)",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2263",
+          "date": "2026-12-16",
+          "category": "채용",
+          "pinned": false
+        },
+        {
+          "id": "2257",
+          "title": "2026 한·아프리카 청년포럼 안내",
+          "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2257",
+          "date": "2026-12-14",
+          "category": "일반",
+          "pinned": false
+        }
+      ]
     },
     {
       "site_id": "ysgsa",
@@ -40,7 +200,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-30T03:56:08.323Z",
+      "fetched_at": "2026-12-30T13:17:01.826Z",
       "count": 1,
       "items": [
         {
