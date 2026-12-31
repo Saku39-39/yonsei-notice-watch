@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:02:15.962Z",
+  "generated_at": "2026-12-31T13:35:29.430Z",
   "sites": [
     {
       "site_id": "graduate",
@@ -7,7 +7,7 @@
       "site_url": "https://graduate.yonsei.ac.kr/graduate/board/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-31T04:02:01.735Z",
+      "fetched_at": "2026-12-31T13:35:15.165Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -18,7 +18,7 @@
       "site_url": "https://socsci.yonsei.ac.kr/socsci/community/notice.do",
       "type": "jwxe",
       "status": "error",
-      "fetched_at": "2026-12-31T04:02:12.228Z",
+      "fetched_at": "2026-12-31T13:35:25.659Z",
       "error": "fetch failed",
       "count": 0,
       "items": []
@@ -29,7 +29,7 @@
       "site_url": "https://glc.yonsei.ac.kr/notice/",
       "type": "kboard",
       "status": "ok",
-      "fetched_at": "2026-12-31T04:02:14.248Z",
+      "fetched_at": "2026-12-31T13:35:27.618Z",
       "count": 20,
       "items": [
         {
@@ -154,7 +154,7 @@
         },
         {
           "id": "2271",
-          "title": "[바이오던스] 북미 리테일 인턴(채용연계형) 채용 공고 New",
+          "title": "[바이오던스] 북미 리테일 인턴(채용연계형) 채용 공고",
           "url": "https://glc.yonsei.ac.kr/notice/?mod=document&uid=2271",
           "date": "2026-12-30",
           "category": "취업",
@@ -200,7 +200,7 @@
       "site_url": "https://ysgsa.yonsei.ac.kr/notice1",
       "type": "generic",
       "status": "ok",
-      "fetched_at": "2026-12-31T04:02:15.962Z",
+      "fetched_at": "2026-12-31T13:35:29.430Z",
       "count": 1,
       "items": [
         {
